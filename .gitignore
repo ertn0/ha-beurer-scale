@@ -4,3 +4,4 @@ export/
 __pycache__/
 .DS_Store
 .pytest_cache/
+shell_exec.log

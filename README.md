@@ -144,6 +144,11 @@ number was not confirmed in time.
 All data stays local. Debug logs contain raw measurement packets; do not post
 them publicly without removing them.
 
+## Support
+
+If this integration is useful to you, you can buy me a coffee on
+[Ko-fi](https://ko-fi.com/ertn0).
+
 ## License
 
 MIT
